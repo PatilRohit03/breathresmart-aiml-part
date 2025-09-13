@@ -1,0 +1,6 @@
+flask==2.2.5
+flask_sqlalchemy==3.0.3
+transformers==4.34.0
+torch==2.0.1
+Pillow==10.0.1
+requests==2.31.0
